@@ -71,7 +71,7 @@ The project demonstrates the complete data analytics workflow, including data cl
 ## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="Dashboard_Screenshots/dashboard_overview.png" width="800" alt="Power BI Dashboard Overview"/>
+  <img src="https://github.com/bhumikachandan-82/Ausify-Technology-Internship/blob/main/Content%20Analysis%20Dashboard.png"/>
 </p>
 
 > Replace the image path above with your actual dashboard screenshot filename.
